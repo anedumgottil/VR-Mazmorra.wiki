@@ -22,6 +22,7 @@ The anomaly set about the facility, running loose among the old tattered equipme
 Play as either the Rogue AI or the Technodude in two exciting modes of play! You only need one PC and a room-scale VR setup to enjoy Technodungeon. The Rogue AI gets a top-down, 2D-view of the whole dungeon and attempts to route the Technoenergy to it's core while the Technodude tries to stop it at all costs, in a 3D Virtual Reality environment! The Rogue AI shapes the world that the Technodude plays in, providing him with obstacles, traps, and more, and the Technodude must fight his way through all of it.
 
 ### Rogue AI - The Custodian
+<img alt="rogue ai icon" src="https://c2.staticflickr.com/4/3601/3545085875_42de9240c7.jpg" width="200" height="200" align="right" />
 
 The AI of this research facility, known as the Custodian, was built to keep the facility running smoothly and well-maintained. But the years have not been kind to it's circuits, and as the power runs out in it's backup power supplies, the AI is forced to turn to drastic actions: activating the T.E.D. and routing the Technoenergy directly into it's core! 
 
@@ -30,6 +31,7 @@ The Rogue AI gets a top-down 2D view of the dungeon at all times, and is capable
 The Custodian must create Reactor and Coolant setups to slowly gain the energy it needs to eventually connect the Technocore to it's AI Core using the Technoconduit. But in doing so, it opens up potential areas with equipment for the Technodude to exploit, and provides paths that he can use to traverse the map.
 
 ### The Technodude
+<img alt="Techno Is Energy" src="https://i.pinimg.com/736x/03/4a/54/034a541a871defa14566a6089a0c1382--techno-party-dj-techno.jpg" width="200" height="200" align="right" />
 
 The Technodude is a relic of a long-lost race of Technowarriors, sent from the unearthly plane of the Technodimension to destroy all those who steal the power of Techno without proper licensing and royalty agreements. When the Technorift opened, the Technodude was summoned forth to destroy those who dare tamper with his Technoenergy, and bring forth the just hammer of intense bass and four-on-the-floor beats to smite them.
 
