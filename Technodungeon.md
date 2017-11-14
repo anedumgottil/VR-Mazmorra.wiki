@@ -1,3 +1,5 @@
+MAINTENANCE IN PROGRESS -- This website is being updated until 2AM Tuesday November 13. Please watch for changes.
+
 ![Technodungeon](https://raw.githubusercontent.com/Anedumgottil/VR-Mazmorra/master/Technodungeon.png "Technodungeon Splash Logo")
 ## What is Technodungeon?
 
