@@ -1,6 +1,5 @@
-MAINTENANCE IN PROGRESS -- This website is being updated until 2AM Tuesday November 13. Please watch for changes.
+<img alt="TECHNODUNGEON" src="https://raw.githubusercontent.com/Anedumgottil/VR-Mazmorra/master/Technodungeon.png" width="625" height="200" align="center" />
 
-![Technodungeon](https://raw.githubusercontent.com/Anedumgottil/VR-Mazmorra/master/Technodungeon.png "Technodungeon Splash Logo")
 ## What is Technodungeon?
 
 Technodungeon is a procedurally-generated, asymmetric, rogue-like VR game. It centers around two players, a rogue AI and a brave adventurer inside a dangerous, futuristic space dungeon.
